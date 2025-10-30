@@ -24,7 +24,7 @@ jobs:
         id: meta
         uses: docker/metadata-action@v5
         with:
-          images: ghcr.io/01builders/eth-faucet
+          images: ghcr.io/01builders/eden-faucet
           tags: |
             type=ref,event=branch
             type=ref,event=pr
